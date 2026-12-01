@@ -3,11 +3,11 @@
 Score = Demand + Business fit + Gap + Winnability (each 1–5). Highest first. Re-score each run.
 "Breaking" items (new rules with deadlines) jump the queue.
 
+> 2026-12-01: published the driving-licence, marriage and Budget 2027 posts. Follow-ups: update the driving and
+> Budget posts when the legal notices are published (Bill 15); Spanish version of the marriage guide.
+
 | Score | Topic / working title | Target queries | Audience | Pillar → money page | Notes |
 |---|---|---|---|---|---|
-| 19 | Non-EU driving licence in Malta: the new monthly charge and how to exchange your licence (with translation) | exchange driving licence malta, non-eu licence malta 2027, €83 driving licence malta | Non-EU residents | Life events → /certified-translations-malta | Budget 2027 announced an €83/month charge for driving on a non-EU category B licence (MaltaToday, 26 Oct 2026). Verify the start date and the exchange rules per country with Transport Malta. Timely. |
-| 18 | Budget 2027: what changes for non-EU residents in Malta from January 2027, and the documents to get ready | malta budget 2027 third country nationals, long-term residence malta 2027 | Non-EU residents | Moving to Malta → /certified-translations-malta | Budget presented 26 Oct 2026; measures depend on legal notices. Verify each measure. |
-| 18 | Getting married in Malta as a foreigner: documents, deadlines and translations | getting married in malta foreigner documents, marriage registry malta requirements | Couples (EU/non-EU) | Life events → /certified-translations-malta | Registry wants papers ≥ 6 weeks before; names must match exactly. Translayte covers it thinly. EN + ES. |
 | 17 | Registering a foreign birth or marriage in Malta: translations and matching names | register foreign birth malta, register foreign marriage malta | Maltese citizens' families abroad | Life events | Public Registry rejects mismatched personal details. |
 | 17 | Malta Nomad Residence Permit 2026: document checklist (police clearance, apostille, translation) | malta nomad residence permit documents | Remote workers | Moving to Malta | Income threshold €42,000 per 2026 sources; verify on official site. |
 | 16 | MQRIC recognition: how to get foreign qualifications recognised in Malta (and translate them) | mqric recognition, recognise degree in malta | Workers, students | Life events | Fees €15/€30 (MFHEA). Translations into English/Maltese required. |

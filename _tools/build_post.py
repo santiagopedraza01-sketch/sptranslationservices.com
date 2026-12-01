@@ -86,7 +86,8 @@ def build(src):
         mins = max(2, round(words / 220))
         toc = ''.join(f'<li><a href="#{i}">{h}</a></li>' for i, h in heads)
         faqs = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in p.get('faqs', []))
-        sources = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{html.escape(n)}</a></li>' for n, u in p.get('sources', []))
+        sources = ''.join((f'<li><a href="{u}" target="_blank" rel="noopener">{html.escape(n)}</a></li>' if u else f'<li>{html.escape(n)}</li>')
+                          for n, u in p.get('sources', []))      # a source with no URL is listed as plain text
         related = ''.join(f'<a href="{h}"><b>{html.escape(n)}</b><span>{html.escape(d)}</span><em>{t["read"]}</em></a>' for h, n, d in p.get('related', []))
 
         graph = [
