@@ -1551,3 +1551,20 @@ hr{border:0;border-top:1px solid var(--rule);margin:0}
 .bcard__by img{width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:50% 18%}
 @media (max-width:1100px){ .bcards{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media (max-width:640px){ .bcards{grid-template-columns:1fr} .blogroll__head{flex-direction:column;align-items:flex-start} }
+
+/* iGaming hero (hero--v2 + trust card) */
+.hero--igaming .crumb{margin-bottom:22px}
+.hero--igaming .hero__bg,.hero--igaming .hero__video{object-position:70% 50%}
+.trust__list{list-style:none;margin:20px 0 24px;padding:0;display:grid;gap:16px}
+.trust__list li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.trust__ico{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(196,172,128,.14);color:var(--brass-light)}
+.trust__ico svg{width:18px;height:18px}
+.trust__list b{display:block;font-weight:500;font-size:.95rem;color:var(--on-dark)}
+.trust__list span{display:block;font-size:.8rem;line-height:1.5;color:var(--on-dark-mute)}
+.trust__quote{margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(242,239,233,.12)}
+.trust__quote blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:1.02rem;line-height:1.5;color:var(--on-dark)}
+.trust__quote figcaption{display:flex;align-items:center;gap:10px;margin-top:12px}
+.trust__quote figcaption img{width:30px;height:auto}
+.trust__quote figcaption span{font-size:.74rem;line-height:1.4;color:var(--on-dark-mute)}
+.trust__quote figcaption b{display:block;font-weight:500;color:var(--on-dark-soft)}
+.trust__list .trust__ico{display:grid;place-items:center;font-size:0;line-height:0}

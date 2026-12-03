@@ -60,8 +60,8 @@ def block(lang):
 for f, lang in [('igaming-translation-services.html','en'), ('traduccion-igaming.html','es')]:
     s = open(f, encoding='utf-8').read()
     s = re.sub(r'<!-- igflow:start.*?<!-- igflow:end -->\n', '', s, flags=re.S)
-    s = s.replace('<section class="pagehead pagehead--flow" id="top">', '<section class="pagehead" id="top">', 1)
-    i = s.index('<section class="pagehead" id="top">')
+    m = re.search(r'<section class="[^"]*" id="top">', s)
+    i = m.start()
     j = s.index('</section>', i) + len('</section>\n')
     s = s[:j] + block(lang) + s[j:]
     if 'src="igflow.js' not in s:
