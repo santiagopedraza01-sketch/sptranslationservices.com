@@ -4,6 +4,7 @@ Newest first. Check here before choosing a topic, so posts don't compete for the
 
 | Date | URL | Title | Target query | Pillar |
 |---|---|---|---|---|
+| 2026-12-03 | /blog/register-foreign-birth-marriage-malta/ | Registering a foreign birth or marriage in Malta | register foreign birth malta, register foreign marriage malta | Life events |
 | 2026-12-01 | /blog/malta-budget-2027-non-eu-residents/ | Malta Budget 2027: what changes for non-EU residents | malta budget 2027 third country nationals | Moving to Malta |
 | 2026-12-01 | /blog/getting-married-in-malta-documents/ | Getting married in Malta as a foreigner | getting married in malta foreigner documents | Life events |
 | 2026-12-01 | /blog/malta-non-eu-driving-licence-2027/ | Driving in Malta on a non-EU licence: 2027 changes | non-eu driving licence malta 2027, €83 driving charge | Life events |

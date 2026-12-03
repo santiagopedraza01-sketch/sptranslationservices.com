@@ -6,9 +6,11 @@ Score = Demand + Business fit + Gap + Winnability (each 1–5). Highest first. R
 > 2026-12-01: published the driving-licence, marriage and Budget 2027 posts. Follow-ups: update the driving and
 > Budget posts when the legal notices are published (Bill 15); Spanish version of the marriage guide.
 
+> 2026-12-03: Budget/driving legal notices still unpublished (checked). New: non-EU student fees rise from 2027 (MaltaToday).
+
 | Score | Topic / working title | Target queries | Audience | Pillar → money page | Notes |
 |---|---|---|---|---|---|
-| 17 | Registering a foreign birth or marriage in Malta: translations and matching names | register foreign birth malta, register foreign marriage malta | Maltese citizens' families abroad | Life events | Public Registry rejects mismatched personal details. |
+| 17 | Studying in Malta as a non-EU student in 2027: higher fees and the documents to translate (transcripts, diplomas, bank letters) | malta student visa 2027 fees, study in malta documents | Non-EU students | Life events → /certified-translations-malta | MaltaToday: non-EU students to pay much higher fees from 2027. Verify amounts. |
 | 17 | Malta Nomad Residence Permit 2026: document checklist (police clearance, apostille, translation) | malta nomad residence permit documents | Remote workers | Moving to Malta | Income threshold €42,000 per 2026 sources; verify on official site. |
 | 16 | MQRIC recognition: how to get foreign qualifications recognised in Malta (and translate them) | mqric recognition, recognise degree in malta | Workers, students | Life events | Fees €15/€30 (MFHEA). Translations into English/Maltese required. |
 | 16 | Police conduct certificates for Malta: apostille, validity and translation by country | police clearance malta apostille, nbi clearance malta, india pcc malta | Non-EU workers (PH, IN, NP, CO…) | Certified & apostille | Split by top nationalities later (Philippines, India, Nepal, Colombia). |
