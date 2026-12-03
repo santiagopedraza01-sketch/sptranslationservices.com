@@ -35,7 +35,7 @@ def apply(key, page):
     if not m or 'pagehead--photo' in m.group(1): return f'{page}: skipped'
     cls = m.group(1) if 'pagehead--bg' in m.group(1) else m.group(1) + ' pagehead--bg'
     s = s[:m.start()] + f'<section class="pagehead{cls}" id="top">\n  {tag}' + s[m.end():]
-    s = s.replace(f'<meta property="og:image" content="{BASE}/img/og-image.jpg">', f'<meta property="og:image" content="{BASE}/img/hero/{key}.jpg">')
+    s = re.sub(rf'<meta property="og:image" content="{BASE}/img/(og-image|hero/[a-z0-9-]+)\.jpg">', f'<meta property="og:image" content="{BASE}/img/hero/{key}.jpg">', s, count=1)
     if s != o: open(page, 'w', encoding='utf-8').write(s); return f'{page}: updated'
     return f'{page}: unchanged'
 

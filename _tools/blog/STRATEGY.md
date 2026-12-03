@@ -23,6 +23,12 @@ Never publish for the sake of publishing: if no topic clears the bar below, upda
 | Content & localisation | "multilingual SEO content", "website translation cost" | /content-writing-services, /website-translation-services |
 | Languages | "Italian to English certified translation Malta" | the language page |
 
+## Keywords
+See `_tools/blog/keywords.md` (Malta search data from Switchboard/DataForSEO). Work the commercial cluster
+("certified translator Malta", "translator Malta", "translation services Malta", "official translation") naturally into
+every relevant post, and link it to the certified translations page. Refresh the research every few months
+(Switchboard API key: keychain service "switchboard-api"; endpoint docs in the Switchboard ReadMe).
+
 ## What earns a slot (score each candidate 1–5, publish the highest total)
 - **Demand**: real people searching now (Google suggest / People Also Ask, forums, Facebook groups,
   Reddit r/malta, news). Time-sensitive events (new rules, deadlines, budget measures) score 5.

@@ -132,13 +132,15 @@ def lang_page(L, lang):
     cert = 'certified-translations-malta' if en else 'traducciones-certificadas-malta'
     mt = L['code'] == 'mt'
     if en:
-        title = f'{name} Translation Services in Malta — Certified {name} ⇄ English | SP Translations'
-        desc = f'{name} translation in Malta: certified {name} ⇄ English translations of civil, academic, legal and company documents, signed, dated and stamped by an accredited translator.'
-        h1 = f'{name} translation services in Malta'
+        title = (f'English to Maltese Translation — Maltese Translator in Malta | SP Translations' if name == 'Maltese' else
+                 f'{name} Translator in Malta — Certified {name} ⇄ English Translation | SP Translations')
+        desc = (f'Professional English to Maltese and Maltese to English translation by a certified translator in Malta: documents, websites and business content, signed, dated and stamped.' if name == 'Maltese' else
+                f'{name} translator in Malta: certified {name} ⇄ English translations of civil, academic, legal and company documents, signed, dated and stamped by an accredited translator.')
+        h1 = ('Maltese translator in Malta: English ⇄ Maltese translation' if mt else f'{name} translation services in Malta')
         lede = f'Certified {name} ⇄ English translations for documents from {L["where_en"]}, ordered online and signed, dated and stamped by a professional, accredited translator.'
     else:
-        title = f'Traducción de {low} en Malta — Traducción certificada {low} ⇄ inglés | SP Translations'
-        desc = f'Traducción de {low} en Malta: traducciones certificadas {low} ⇄ inglés de documentos civiles, académicos, legales y de empresa, firmadas, fechadas y selladas por un traductor acreditado.'
+        title = f'Traductor de {low} en Malta — Traducción certificada {low} ⇄ inglés | SP Translations'
+        desc = f'Traductor de {low} en Malta: traducciones certificadas {low} ⇄ inglés de documentos civiles, académicos, legales y de empresa, firmadas, fechadas y selladas por un traductor acreditado.'
         h1 = f'Traducción de {low} en Malta'
         lede = f'Traducciones certificadas {low} ⇄ inglés para documentos {"de " + L["where_es"] if not L["where_es"].startswith("los ") else "de " + L["where_es"]}, con solicitud online, firmadas, fechadas y selladas por un traductor profesional acreditado.'
     pairs = ([f'{name} → English', f'English → {name}'] if en else
@@ -192,7 +194,29 @@ def lang_page(L, lang):
            [(hub, 'Todos nuestros idiomas', 'Nuestros 14 idiomas principales, además de más de 120 a través de nuestra red.'),
             (cert, 'Traducciones certificadas en Malta', 'Documentos oficiales para el Public Registry, JobsPlus, tribunales, bancos y empleadores.'),
             ('guia-documentos-residencia-malta', 'Documentos para la residencia en Malta', 'Qué documentos personales suelen necesitar traducción y cómo prepararlos.')])
-    main = (pagehead([(T[lang]['home'], home), (T[lang]['hub'], f'/{hub}'), (name, None)], h1, lede) + s1 + s2 + s3 + faq(faqs, lang) + related(lang, rel) + '\n' + start_section(lang) + '\n')
+    s_mt = ''
+    if mt:   # Maltese: answer the large "English to Maltese translation" / "Maltese translator" searches
+        s_mt = section('warm', 'english-maltese', ('English ⇄ Maltese' if en else 'Inglés ⇄ maltés'),
+                       ('Beyond machine translation.' if en else 'Más allá de la traducción automática.'),
+                       ('Professional English to Maltese translation, by a Maltese translator.' if en else
+                        'Traducción profesional del inglés al maltés, por un traductor de maltés.'),
+                       ('      <div class="prose rise">\n'
+                        '        <p>Free tools are fine for getting the gist of a sentence, but Maltese is a small language with its own spelling, grammar and legal vocabulary, and machine translation often gets it wrong. For anything official, public or published, use a professional <strong>Maltese translator</strong>.</p>\n'
+                        '        <ul><li><strong>English to Maltese translation</strong> for public notices, websites, apps, marketing, government tenders and documents for Maltese authorities.</li>'
+                        '<li><strong>Maltese to English translation</strong> for Maltese certificates, court and notarial documents, contracts and letters you need to use abroad.</li>'
+                        '<li><strong>Certified translations</strong> signed, dated and stamped by a professional, accredited translator in Malta, accepted by most authorities, employers and universities.</li></ul>\n'
+                        '        <p>Every Maltese translation is done by a native speaker and checked before delivery, with names, places and dates kept exactly as in the original.</p>\n'
+                        '      </div>\n') if en else
+                       ('      <div class="prose rise">\n'
+                        '        <p>Las herramientas gratuitas sirven para entender una frase, pero el maltés es un idioma pequeño con su propia ortografía, gramática y vocabulario jurídico, y la traducción automática suele fallar. Para cualquier texto oficial, público o publicado, recurre a un <strong>traductor de maltés</strong> profesional.</p>\n'
+                        '        <ul><li><strong>Traducción del inglés al maltés</strong> para avisos públicos, webs, apps, marketing, licitaciones y documentos para las autoridades maltesas.</li>'
+                        '<li><strong>Traducción del maltés al inglés</strong> para certificados malteses, documentos judiciales y notariales, contratos y cartas que necesites usar en el extranjero.</li>'
+                        '<li><strong>Traducciones certificadas</strong> firmadas, fechadas y selladas por un traductor profesional acreditado en Malta, aceptadas por la mayoría de autoridades, empleadores y universidades.</li></ul>\n'
+                        '        <p>Cada traducción de maltés la hace un hablante nativo y se revisa antes de la entrega, con nombres, lugares y fechas exactamente como en el original.</p>\n'
+                        '      </div>\n'))
+        faqs.insert(1, (('Can I use a free online tool for English to Maltese translation?', 'For getting the gist, yes. For anything official, published or legally binding, no: machine translation often gets Maltese spelling, grammar and legal terms wrong, and authorities expect a translation signed by a professional translator. We translate English to Maltese and Maltese to English with native-speaker translators.') if en else
+                        ('¿Puedo usar una herramienta gratuita para traducir del inglés al maltés?', 'Para entender la idea, sí. Para algo oficial, publicado o jurídicamente vinculante, no: la traducción automática suele fallar en la ortografía, la gramática y los términos jurídicos malteses, y las autoridades esperan una traducción firmada por un traductor profesional. Traducimos del inglés al maltés y del maltés al inglés con traductores nativos.')))
+    main = (pagehead([(T[lang]['home'], home), (T[lang]['hub'], f'/{hub}'), (name, None)], h1, lede) + s1 + s_mt + s2 + s3 + faq(faqs, lang) + related(lang, rel) + '\n' + start_section(lang) + '\n')
     graph = [
         {'@type': 'WebPage', '@id': f'{D}/{slug}#webpage', 'url': f'{D}/{slug}', 'name': title, 'description': desc, 'inLanguage': lang,
          'isPartOf': {'@id': f'{D}/#website'}, 'about': {'@id': f'{D}/#practice'}, 'breadcrumb': {'@id': f'{D}/{slug}#breadcrumb'}, 'mainEntity': {'@id': f'{D}/{slug}#service'}},
