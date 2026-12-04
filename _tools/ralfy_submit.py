@@ -29,12 +29,20 @@ def canonical(path, rev='HEAD'):
     m = re.search(r'<link rel="canonical" href="([^"]+)"', s)
     return m.group(1) if m and m.group(1).startswith(BASE) else None
 
+def show(rev, path):
+    r = subprocess.run(['git', 'show', f'{rev}:{path}'], capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else None
+
+def normalise(s):
+    # ignore changes that don't change what a reader or search engine sees: asset version stamps (?v=…)
+    return re.sub(r'\?v=[0-9a-z]+', '', s or '')
+
 def changed(before, after):
     if not before or set(before) == {'0'}: before = f'{after}~1'
     out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AMR', before, after], capture_output=True, text=True, check=True).stdout
     urls = []
     for f in out.split():
-        if page_file(f):
+        if page_file(f) and normalise(show(before, f)) != normalise(show(after, f)):
             u = canonical(f, after)
             if u and u not in urls: urls.append(u)
     return urls
