@@ -1,9 +1,10 @@
-# Submits new and updated pages to Ralfy Index for Google indexing after each push to main.
+# Submits new and updated pages for indexing after each push to main: IndexNow (Bing, Yandex and
+# partners; free, feeds ChatGPT search and Copilot) and Ralfy Index (Google).
 # This does not publish the site: GitHub Pages still deploys from the root of main as before.
 # It waits for that Pages build to finish, then runs _tools/ralfy_submit.py on the pages changed in
 # the push. Needs the repository secret RALFY_API_KEY. Optional repository variable RALFY_INSTANT=1
 # switches to Ralfy's instant mode. "Run workflow" (manual) can submit all sitemap URLs or a list.
-name: Submit pages to Ralfy Index
+name: Submit pages for indexing (IndexNow + Ralfy Index)
 
 on:
   push:
@@ -48,6 +49,18 @@ jobs:
             sleep 20
           done
           echo "::warning::Pages build not confirmed after 20 minutes; submitting live pages only"
+
+      - name: Submit to IndexNow (Bing, Yandex and partners)
+        env:
+          BEFORE: ${{ github.event.before }}
+          MODE: ${{ github.event.inputs.mode || 'changed' }}
+          URLS: ${{ github.event.inputs.urls }}
+        run: |
+          case "$MODE" in
+            all)  python3 _tools/indexnow_submit.py --all ;;
+            urls) python3 _tools/indexnow_submit.py --urls $URLS ;;
+            *)    python3 _tools/indexnow_submit.py --range "${BEFORE:-}" "$GITHUB_SHA" ;;
+          esac
 
       - name: Submit to Ralfy Index
         env:

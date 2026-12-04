@@ -1568,3 +1568,10 @@ hr{border:0;border-top:1px solid var(--rule);margin:0}
 .trust__quote figcaption span{font-size:.74rem;line-height:1.4;color:var(--on-dark-mute)}
 .trust__quote figcaption b{display:block;font-weight:500;color:var(--on-dark-soft)}
 .trust__list .trust__ico{display:grid;place-items:center;font-size:0;line-height:0}
+/* testimonial in the iGaming trust card: a separate inset, clearly a client review */
+.trust__quote{margin-top:24px;padding:16px 18px 14px;border:1px solid rgba(196,172,128,.28);border-radius:12px;background:rgba(242,239,233,.05)}
+.trust__label{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--on-dark-mute)}
+.trust__stars{color:#E6B94E;letter-spacing:1px;font-size:.78rem}
+.trust__quote blockquote{font-size:.98rem}
+.trust__quote figcaption span{font-size:.74rem}
+.trust__quote figcaption b{display:inline;color:var(--on-dark-soft)}
