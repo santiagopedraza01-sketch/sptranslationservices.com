@@ -10,7 +10,6 @@ Score = Demand + Business fit + Gap + Winnability (each 1–5). Highest first. R
 
 | Score | Topic / working title | Target queries | Audience | Pillar → money page | Notes |
 |---|---|---|---|---|---|
-| 20 | Apostille in Malta: where to get it, opening hours, cost, and translating apostilled documents | apostille malta (170), apostille office malta (140), apostille malta opening hours (70), apostille valletta | Everyone with Maltese documents for abroad | Certified & apostille → /certified-translations-malta | Highest-volume commercial cluster in keywords.md. Verify office/hours/fees on official sources. |
 | 17 | Studying in Malta as a non-EU student in 2027: higher fees and the documents to translate (transcripts, diplomas, bank letters) | malta student visa 2027 fees, study in malta documents | Non-EU students | Life events → /certified-translations-malta | MaltaToday: non-EU students to pay much higher fees from 2027. Verify amounts. |
 | 17 | Malta Nomad Residence Permit 2026: document checklist (police clearance, apostille, translation) | malta nomad residence permit documents | Remote workers | Moving to Malta | Income threshold €42,000 per 2026 sources; verify on official site. |
 | 16 | MQRIC recognition: how to get foreign qualifications recognised in Malta (and translate them) | mqric recognition, recognise degree in malta | Workers, students | Life events | Fees €15/€30 (MFHEA). Translations into English/Maltese required. |
