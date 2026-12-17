@@ -34,6 +34,13 @@ function doPost(e) {
     data = JSON.parse((e && e.postData && e.postData.contents) || '{}');
     var fields = data.fields || {};
     if (fields._honey) return json_({ ok: true });            // spam trap filled in: drop silently
+    // Bots and scanners post to this public URL with no form or empty fields: drop those too.
+    // Every real submission from the website names one of the forms in SUBJECTS.
+    if (!SUBJECTS.hasOwnProperty(data.form)) return json_({ ok: false, error: 'bad_request' });
+    var filled = Object.keys(fields).filter(function (k) {
+      return k.charAt(0) !== '_' && k !== 'consent' && String(fields[k]).trim() !== '';
+    });
+    if (!filled.length && !(data.files || []).length) return json_({ ok: false, error: 'empty' });
 
     var files = (data.files || []).slice(0, MAX_FILES);
     var total = files.reduce(function (n, f) { return n + (f.size || 0); }, 0);
