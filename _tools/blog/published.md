@@ -4,6 +4,7 @@ Newest first. Check here before choosing a topic, so posts don't compete for the
 
 | Date | URL | Title | Target query | Pillar |
 |---|---|---|---|---|
+| 2026-12-23 | /blog/mqric-recognition-malta/ | MQRIC recognition in Malta: how to get your foreign degree or diploma recognised | mqric malta, mqric recognition, mqric application | Life events |
 | 2026-12-16 | /blog/study-in-malta-non-eu-students-2027/ | Studying in Malta as a non-EU student in 2027: new fees and documents | malta student visa 2027 fees, study in malta documents | Moving to Malta |
 | 2026-12-06 | /blog/apostille-in-malta/ | Apostille in Malta: where to get it, opening hours, fees and translations | apostille malta, apostille office malta, apostille malta opening hours | Certified |
 | 2026-12-03 | /blog/register-foreign-birth-marriage-malta/ | Registering a foreign birth or marriage in Malta | register foreign birth malta, register foreign marriage malta | Life events |

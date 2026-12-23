@@ -10,10 +10,13 @@ Score = Demand + Business fit + Gap + Winnability (each 1–5). Highest first. R
 
 > 2026-12-16: Bill 15 student fee rises still reported as proposals (no confirmed passage found); update the student and Budget posts when enacted.
 
+> 2026-12-23: published the MQRIC post (Malta volumes: mqric 1,000, mqric malta 880). Other volumes: police conduct malta 4,400 (mostly local),
+> police clearance certificate malta 210, family reunification malta 720, long term residence malta 590, skills pass malta 480, nomad permit under 50.
+> Do family reunification or long-term residence next. mfhea.mt and gov.mt block automated fetches: check facts via search. Bill 15: no report of enactment found.
+
 | Score | Topic / working title | Target queries | Audience | Pillar → money page | Notes |
 |---|---|---|---|---|---|
 | 17 | Malta Nomad Residence Permit 2026: document checklist (police clearance, apostille, translation) | malta nomad residence permit documents | Remote workers | Moving to Malta | Income threshold €42,000 per 2026 sources; verify on official site. |
-| 16 | MQRIC recognition: how to get foreign qualifications recognised in Malta (and translate them) | mqric recognition, recognise degree in malta | Workers, students | Life events | Fees €15/€30 (MFHEA). Translations into English/Maltese required. |
 | 16 | Police conduct certificates for Malta: apostille, validity and translation by country | police clearance malta apostille, nbi clearance malta, india pcc malta | Non-EU workers (PH, IN, NP, CO…) | Certified & apostille | Split by top nationalities later (Philippines, India, Nepal, Colombia). |
 | 15 | Family reunification in Malta: birth and marriage certificates you will need translated | family reunification malta documents | Non-EU families | Moving to Malta | Verify eligibility rules. |
 | 15 | iGaming: localising for newly regulated markets in 2026–27 (Brazil, LatAm, Europe) | igaming localisation brazil, regulated market translation | iGaming companies | iGaming → /igaming-translation-services | MGA: operators increasingly need local licences. EN + ES. |
