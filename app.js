@@ -39,6 +39,19 @@
       r.readAsDataURL(f);
     });
   }
+  /* Approximate location of the sender (from the IP address), looked up only when a quote or contact
+     form is sent. Always resolves within 2.5 s, so a failed or blocked lookup never stops a request. */
+  var LOCATE={docket:1,contactForm:1};
+  function senderLocation(){
+    var none='Unknown (lookup unavailable)';
+    var look=new Promise(function(ok){ ok(fetch('https://get.geojs.io/v1/ip/geo.json',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'})); })
+      .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(d){
+        return [d.city,d.region,d.country].filter(function(v,i,a){ return v&&a.indexOf(v)===i; }).join(', ')||none;
+      })
+      .catch(function(){ return none; });
+    return Promise.race([look,new Promise(function(ok){ setTimeout(function(){ ok(none); },2500); })]);
+  }
   function submitForm(form){
     var url=form.getAttribute('action')||'', fd=new FormData(form);
     if(!GAS.test(url)){
@@ -51,7 +64,10 @@
       if(typeof v!=='string'){ if(v&&v.size) jobs.push(readFile(v)); return; }
       fields[k]=k in fields ? fields[k]+', '+v : v;
     });
-    return Promise.all(jobs).then(function(files){
+    var where=LOCATE[form.id]?senderLocation():Promise.resolve('');
+    return Promise.all([Promise.all(jobs),where]).then(function(got){
+      var files=got[0];
+      if(got[1]) fields.approximate_location=got[1];
       var ctl=window.AbortController?new AbortController():null,
           timer=ctl&&setTimeout(function(){ ctl.abort(); }, files.length?120000:30000);
       /* sent as text/plain so the browser makes a simple request (no CORS preflight) */
